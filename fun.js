@@ -11,7 +11,7 @@
     const size = () => {
       const r = window.devicePixelRatio || 1;
       w = cv.clientWidth; cv.width = w * r; cv.height = h * r; ctx.setTransform(r, 0, 0, r, 0, 0);
-      ctx.fillStyle = "#0d2a2c"; ctx.fillRect(0, 0, w, h); x = 0; last = null;
+      ctx.fillStyle = "#0f1d38"; ctx.fillRect(0, 0, w, h); x = 0; last = null;
     };
     const wave = p => { // p: 0..1 position within one beat
       if (p < .10) return -Math.sin(p / .10 * Math.PI) * 4;          // P wave
@@ -31,8 +31,8 @@
         if (phase >= 1) { phase -= 1; bpm = 68 + Math.round(Math.random() * 8); document.getElementById("bpm").textContent = bpm;
           if (Math.random() < .2) document.getElementById("spo2").textContent = 97 + Math.round(Math.random() * 2); }
         const y = h / 2 + wave(phase);
-        ctx.fillStyle = "#0d2a2c"; ctx.fillRect(x, 0, 14, h);
-        ctx.strokeStyle = "#5ef0c8"; ctx.lineWidth = 2; ctx.lineCap = "round";
+        ctx.fillStyle = "#0f1d38"; ctx.fillRect(x, 0, 14, h);
+        ctx.strokeStyle = "#6fe3ff"; ctx.lineWidth = 2; ctx.lineCap = "round";
         if (last) { ctx.beginPath(); ctx.moveTo(last[0], last[1]); ctx.lineTo(x, y); ctx.stroke(); }
         last = [x, y]; x += 1;
         if (x > w) { x = 0; last = null; }
@@ -41,7 +41,7 @@
     };
     if (reduce) { // static trace
       size(); for (let i = 0; i < w; i++) { phase = (i / 90) % 1; const y = h / 2 + wave(phase);
-        ctx.strokeStyle = "#5ef0c8"; ctx.lineWidth = 2; if (last) { ctx.beginPath(); ctx.moveTo(last[0], last[1]); ctx.lineTo(i, y); ctx.stroke(); } last = [i, y]; }
+        ctx.strokeStyle = "#6fe3ff"; ctx.lineWidth = 2; if (last) { ctx.beginPath(); ctx.moveTo(last[0], last[1]); ctx.lineTo(i, y); ctx.stroke(); } last = [i, y]; }
     } else requestAnimationFrame(step);
   }
 

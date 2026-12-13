@@ -76,27 +76,27 @@ for lang,d in T.items():
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 @page{{size:A4;margin:0}}*{{box-sizing:border-box}}
-body{{margin:0;font-family:"Plus Jakarta Sans",sans-serif;color:#0f2a2e;font-size:8.9pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+body{{margin:0;font-family:"Plus Jakarta Sans",sans-serif;color:#13203a;font-size:8.9pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .page{{width:210mm;height:297mm;display:grid;grid-template-columns:66mm 1fr;overflow:hidden}}
-aside{{background:#eef8f5;padding:11mm 7mm 8mm;border-right:1px solid #d6ece6}}
-.ph{{width:40mm;height:47mm;border-radius:6mm;object-fit:cover;display:block;margin:0 auto 4mm;border:3px solid #fff;box-shadow:0 6px 18px -8px rgba(14,60,60,.4)}}
-aside h3{{font-size:9pt;color:#0e8f7e;margin:4.5mm 0 1.5mm;letter-spacing:.02em}}
-.ci{{margin-bottom:1.6mm;font-size:8.8pt;word-break:break-word}}.ci small{{display:block;color:#5b6f73;font-size:7.6pt}}
-.tags span{{display:inline-block;background:#fff;border:1px solid #cfe7e1;border-radius:99px;padding:1mm 2.6mm;margin:0 1.2mm 1.4mm 0;font-size:8pt;font-weight:600;color:#0a6f62}}
-aside h4{{font-size:8.2pt;margin:2.6mm 0 1.2mm;color:#0f2a2e}}.sk{{list-style:none;margin:0;padding:0}}.sk li{{position:relative;padding-left:3.2mm;margin-bottom:.9mm;font-size:8.1pt;line-height:1.3;color:#33494d}}.sk li::before{{content:"";position:absolute;left:0;top:1.5mm;width:1.4mm;height:1.4mm;border-radius:50%;background:#0e8f7e}}.lg{{display:flex;justify-content:space-between;margin-bottom:1.4mm;font-size:8.8pt}}.lg span{{color:#5b6f73}}
+aside{{background:#eef3fb;padding:11mm 7mm 8mm;border-right:1px solid #d8e4f4}}
+.ph{{width:40mm;height:47mm;border-radius:6mm;object-fit:cover;display:block;margin:0 auto 4mm;border:3px solid #fff;box-shadow:0 6px 18px -8px rgba(20,35,70,.4)}}
+aside h3{{font-size:9pt;color:#2f6fd1;margin:4.5mm 0 1.5mm;letter-spacing:.02em}}
+.ci{{margin-bottom:1.6mm;font-size:8.8pt;word-break:break-word}}.ci small{{display:block;color:#5b6578;font-size:7.6pt}}
+.tags span{{display:inline-block;background:#fff;border:1px solid #d3e2f7;border-radius:99px;padding:1mm 2.6mm;margin:0 1.2mm 1.4mm 0;font-size:8pt;font-weight:600;color:#1f4f9e}}
+aside h4{{font-size:8.2pt;margin:2.6mm 0 1.2mm;color:#13203a}}.sk{{list-style:none;margin:0;padding:0}}.sk li{{position:relative;padding-left:3.2mm;margin-bottom:.9mm;font-size:8.1pt;line-height:1.3;color:#3a4558}}.sk li::before{{content:"";position:absolute;left:0;top:1.5mm;width:1.4mm;height:1.4mm;border-radius:50%;background:#2f6fd1}}.lg{{display:flex;justify-content:space-between;margin-bottom:1.4mm;font-size:8.8pt}}.lg span{{color:#5b6578}}
 main{{padding:11mm 12mm 6mm 11mm}}
-h1{{font-size:27pt;line-height:1.02;letter-spacing:-.03em;margin:0;font-weight:800}}h1 i{{font-style:normal;color:#0e8f7e}}
-.sub{{font-size:11.5pt;font-weight:700;color:#0a6f62;margin:2.5mm 0 5mm}}
-.ecg{{width:100%;height:7mm;margin:-2mm 0 0}}.ecg path{{fill:none;stroke:#0e8f7e;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}}
-h2{{font-size:10.5pt;margin:3.8mm 0 2mm;display:flex;align-items:center;gap:3mm}}h2::after{{content:"";flex:1;height:1px;background:#d6ece6}}
-.lead{{margin:0;color:#33494d}}
-.job{{margin-bottom:2.3mm;padding-left:4mm;border-left:2px solid #cfe7e1}}
-.jh{{display:flex;justify-content:space-between;gap:3mm;align-items:baseline}}.jh b{{font-size:10pt}}.jh span{{font-size:8pt;font-weight:700;color:#0a6f62;background:#e3f5f1;border-radius:99px;padding:.4mm 2.4mm;white-space:nowrap}}
-.org{{color:#5b6f73;font-weight:600;font-size:8.8pt}}.job p{{margin:1mm 0 0;color:#33494d;font-size:9pt}}
+h1{{font-size:27pt;line-height:1.02;letter-spacing:-.03em;margin:0;font-weight:800}}h1 i{{font-style:normal;color:#2f6fd1}}
+.sub{{font-size:11.5pt;font-weight:700;color:#1f4f9e;margin:2.5mm 0 5mm}}
+.ecg{{width:100%;height:7mm;margin:-2mm 0 0}}.ecg path{{fill:none;stroke:#2f6fd1;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}}
+h2{{font-size:10.5pt;margin:3.8mm 0 2mm;display:flex;align-items:center;gap:3mm}}h2::after{{content:"";flex:1;height:1px;background:#d8e4f4}}
+.lead{{margin:0;color:#3a4558}}
+.job{{margin-bottom:2.3mm;padding-left:4mm;border-left:2px solid #d3e2f7}}
+.jh{{display:flex;justify-content:space-between;gap:3mm;align-items:baseline}}.jh b{{font-size:10pt}}.jh span{{font-size:8pt;font-weight:700;color:#1f4f9e;background:#e7f0fc;border-radius:99px;padding:.4mm 2.4mm;white-space:nowrap}}
+.org{{color:#5b6578;font-weight:600;font-size:8.8pt}}.job p{{margin:1mm 0 0;color:#3a4558;font-size:9pt}}
 .baby{{display:flex;align-items:center;gap:2mm;margin-top:1mm;background:#fff1f4;border:1px solid #f7d9e1;border-radius:99px;padding:.8mm 3mm;font-size:8.3pt;color:#9b2c4a;font-weight:600;width:fit-content}}
 .baby svg{{width:3.4mm;height:3.4mm;fill:#e8506b}}
-.pls{{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm}}.pl{{display:flex;flex-direction:column;gap:0;font-size:8.8pt;padding:.6mm 0;border-bottom:1px dashed #e2ecea}}.pl em{{font-style:normal;color:#5b6f73;white-space:nowrap}}
-.other{{font-size:8.3pt;color:#5b6f73;margin:1.8mm 0 0}}
+.pls{{display:grid;grid-template-columns:1fr 1fr;column-gap:6mm}}.pl{{display:flex;flex-direction:column;gap:0;font-size:8.8pt;padding:.6mm 0;border-bottom:1px dashed #e3e9f2}}.pl em{{font-style:normal;color:#5b6578;white-space:nowrap}}
+.other{{font-size:8.3pt;color:#5b6578;margin:1.8mm 0 0}}
 </style></head><body><div class="page">
 <aside><img class="ph" src="data:image/jpeg;base64,{photo}">
 <h3>{d['contact_h']}</h3>
