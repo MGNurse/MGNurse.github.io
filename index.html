@@ -30,6 +30,7 @@
       <a href="#experience" data-i18n="nav.experience">Experience</a>
       <a href="#education" data-i18n="nav.education">Education</a>
       <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#game" data-i18n="nav.game">Game</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
     <div class="topbar-actions">
@@ -49,10 +50,14 @@
 
   <!-- ===== Hero ===== -->
   <section class="hero">
+    <div class="floaters" aria-hidden="true">
+      <span class="f f1">✚</span><span class="f f2">♥</span><span class="f f3">✚</span><span class="f f4">●</span>
+      <span class="f f5">♥</span><span class="f f6">✚</span><span class="f f7">●</span><span class="f f8">♥</span>
+    </div>
     <div class="container hero-grid">
       <div class="hero-text reveal">
         <span class="pill"><span class="dot"></span><span data-i18n="hero.badge">Registered nurse · Open to opportunities in Belgium</span></span>
-        <h1>Mary Grace<br><span class="accent">Acebutse</span></h1>
+        <h1 class="name-anim"><span class="w">Mary</span> <span class="w">Grace</span><br><span class="w accent">Acebutse</span></h1>
         <p class="lead" data-i18n="hero.title">Registered nurse (HBO5).</p>
         <p class="sub" data-i18n="hero.sub">Patient-centred, precise care in care homes, hospitals and as a travel nurse in the United States.</p>
         <div class="hero-cta">
@@ -71,10 +76,10 @@
             </div>
           </div>
         </div>
-        <svg class="ecg" viewBox="0 0 600 80" preserveAspectRatio="none" aria-hidden="true">
-          <path d="M0 40 H170 l12 -10 l10 10 H230 l8 18 l14 -52 l14 62 l10 -28 H330 l14 -8 l12 8 H600"/>
-        </svg>
-      </div>
+        <div class="monitor" aria-hidden="true">
+          <div class="mon-top"><span class="mon-live"><i></i>LIVE</span><span class="mon-hr"><b id="bpm">72</b> bpm</span><span class="mon-spo">SpO₂ <b id="spo2">98</b>%</span></div>
+          <canvas id="ecg" height="70"></canvas>
+        </div>      </div>
     </div>
   </section>
 
@@ -276,6 +281,24 @@
     </div>
   </section>
 
+  <!-- ===== Mini-game ===== -->
+  <section id="game" class="section container">
+    <p class="eyebrow" data-i18n="game.eyebrow">Play</p>
+    <h2 data-i18n="game.title">Can you handle a night shift?</h2>
+    <p class="section-lead" data-i18n="game.lead">Patients call for help. Pick the right tool, then tap the patient who needs it. You have 45 seconds.</p>
+    <div class="game">
+      <div class="game-hud">
+        <div><small data-i18n="game.score">Score</small><b id="g-score">0</b></div>
+        <div><small data-i18n="game.time">Time</small><b id="g-time">45</b></div>
+        <div><small data-i18n="game.best">Best</small><b id="g-best">0</b></div>
+        <button class="btn btn-primary g-start" id="g-start" type="button" data-i18n="game.start">Start shift</button>
+      </div>
+      <div class="ward" id="g-ward"></div>
+      <div class="tools" id="g-tools" role="group" aria-label="Tools"></div>
+      <p class="g-msg" id="g-msg" aria-live="polite"></p>
+    </div>
+  </section>
+
   <!-- ===== Contact ===== -->
   <section id="contact" class="section container contact">
     <div class="contact-card reveal">
@@ -301,5 +324,6 @@
 </footer>
 
 <script src="script.js"></script>
+<script src="fun.js"></script>
 </body>
 </html>

@@ -10,7 +10,7 @@ const US_DETAILS = {
 };
 
 /* ===================== Translations ===================== */
-const I18N = {
+window.I18N = {
   en: {
     "nav.about": "About", "nav.experience": "Experience", "nav.education": "Education",
     "nav.skills": "Skills", "nav.contact": "Contact",
@@ -70,6 +70,7 @@ const I18N = {
     "skills.t4": "Patient support", "skills.t5": "Teamwork", "skills.t6": "Adaptability",
     "skills.t7": "Hygiene and infection prevention", "skills.t8": "Reporting",
     "sk.tech": "Technical", "sk.people": "People", "sk.comp": "Computer", "sk.t1": "Vital signs and clinical observation", "sk.t2": "Medication preparation and administration (oral, SC, IM)", "sk.t3": "IV therapy and infusion care", "sk.t4": "Venipuncture and blood sampling", "sk.t5": "Wound care and pressure ulcer prevention", "sk.t6": "Urinary catheterisation", "sk.t7": "Blood glucose monitoring and insulin", "sk.t8": "Enteral tube feeding", "sk.t9": "Aseptic technique and infection prevention", "sk.t10": "Pain, fall and risk assessment", "sk.p1": "Patient and family support", "sk.p2": "Teamwork", "sk.p3": "Clear handover and reporting", "sk.p4": "Adaptability", "sk.c1": "Electronic patient records",
+    "nav.game": "Game", "game.eyebrow": "Play", "game.title": "Can you handle a night shift?", "game.lead": "Patients call for help. Pick the right tool, then tap the patient who needs it. You have 45 seconds.", "game.score": "Score", "game.time": "Time", "game.best": "Best", "game.start": "Start shift", "game.again": "New shift", "g.med": "Medication", "g.iv": "IV drip", "g.wound": "Wound care", "g.vitals": "Vitals check", "g.room": "Room", "g.ready": "Choose a tool, then tap a patient who is calling.", "g.good": "Well done! +10", "g.fast": "Quick response! +15", "g.wrong": "Wrong tool, −5", "g.miss": "A patient waited too long, −5", "g.pick": "First choose a tool below.", "g.end": "Shift over! You scored {s} points.", "g.record": "New best score! 🎉", "g.r1": "Ready for a real shift.", "g.r2": "Great teamwork!", "g.r3": "Grace would be proud!",
     "lang.nl": "Dutch", "lang.en": "English",
 
     "contact.eyebrow": "Contact", "contact.title": "Looking for a dedicated nurse?",
@@ -137,6 +138,7 @@ const I18N = {
     "skills.t4": "Patiëntenbegeleiding", "skills.t5": "Teamwork", "skills.t6": "Flexibiliteit",
     "skills.t7": "Hygiëne en infectiepreventie", "skills.t8": "Rapportage",
     "sk.tech": "Verpleegtechnisch", "sk.people": "Sociaal", "sk.comp": "Computer", "sk.t1": "Parameters en klinische observatie", "sk.t2": "Medicatie klaarzetten en toedienen (oraal, SC, IM)", "sk.t3": "Infuustherapie en -zorg", "sk.t4": "Bloedafname (venapunctie)", "sk.t5": "Wondzorg en decubituspreventie", "sk.t6": "Blaassondage", "sk.t7": "Glycemiecontrole en insuline", "sk.t8": "Sondevoeding", "sk.t9": "Aseptisch werken en infectiepreventie", "sk.t10": "Pijn-, val- en risico-inschatting", "sk.p1": "Begeleiding van patiënt en familie", "sk.p2": "Teamwork", "sk.p3": "Duidelijke overdracht en rapportage", "sk.p4": "Flexibiliteit", "sk.c1": "Elektronisch patiëntendossier",
+    "nav.game": "Spel", "game.eyebrow": "Speel", "game.title": "Kan jij een nachtdienst aan?", "game.lead": "Patiënten bellen om hulp. Kies het juiste hulpmiddel en tik dan op de patiënt die het nodig heeft. Je hebt 45 seconden.", "game.score": "Score", "game.time": "Tijd", "game.best": "Record", "game.start": "Start dienst", "game.again": "Nieuwe dienst", "g.med": "Medicatie", "g.iv": "Infuus", "g.wound": "Wondzorg", "g.vitals": "Parameters", "g.room": "Kamer", "g.ready": "Kies een hulpmiddel en tik op een patiënt die belt.", "g.good": "Goed zo! +10", "g.fast": "Snel gereageerd! +15", "g.wrong": "Verkeerd hulpmiddel, −5", "g.miss": "Een patiënt wachtte te lang, −5", "g.pick": "Kies eerst een hulpmiddel hieronder.", "g.end": "Dienst voorbij! Je scoorde {s} punten.", "g.record": "Nieuw record! 🎉", "g.r1": "Klaar voor een echte dienst.", "g.r2": "Mooi teamwerk!", "g.r3": "Grace zou trots zijn!",
     "lang.nl": "Nederlands", "lang.en": "Engels",
 
     "contact.eyebrow": "Contact", "contact.title": "Op zoek naar een toegewijde verpleegkundige?",
@@ -169,7 +171,7 @@ function renderUS(lang) {
 
 function setLang(lang) {
   if (!I18N[lang]) lang = "en";
-  const dict = I18N[lang];
+  const dict = window.I18N[lang];
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const v = dict[el.dataset.i18n];
@@ -182,6 +184,7 @@ function setLang(lang) {
   document.querySelectorAll("[data-cv]").forEach(a =>
     a.setAttribute("href", `assets/CV_Mary_Grace_Acebutse_${lang.toUpperCase()}.pdf`));
   try { localStorage.setItem("lang", lang); } catch (e) {}
+  document.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
 }
 
 function initialLang() {
