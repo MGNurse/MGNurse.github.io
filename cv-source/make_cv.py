@@ -4,9 +4,10 @@ T = {
  'en': dict(
   title='Registered Nurse (HBO5)', loc='Nijlen, Belgium',
   profile_h='Profile',
-  profile='Qualified HBO5 nurse with experience in residential care centres in Belgium, almost three years as a self-employed travel nurse in the United States, and placements across many hospital departments. I work patient-centred and precisely, with close attention to quality and safety. Back in Belgium since 2026 and looking for new opportunities as a nurse.',
+  profile='Qualified HBO5 nurse with experience in residential care centres in Belgium, more than three years as a travel nurse in the United States, and placements across many hospital departments. I work patient-centred and precisely, with close attention to quality and safety. Back in Belgium since December 2026 and looking for new opportunities as a nurse.',
   exp_h='Experience',
   exp=[
+   ('Travel Nurse, United States','Travel nursing assignments','Jul – Dec 2026',None,None),
    ('WZC Heilig Hart, Nijlen','Nurse · Residential care centre','May – Jul 2026','Nursing care, clinical observation, medication care and reporting.',None),
    ('Travel Nurse, United States','JuliaSpace LLC · Self-employed','Aug 2023 – May 2026','Temporary assignments at US healthcare facilities: patient assessment, medication administration, care planning and documentation, adapting quickly to new teams and protocols.',
      ['Aug 2025 · Six-month maternity break (birth of June)','Feb 2024 · Six-month maternity break (birth of Julia)']),
@@ -36,9 +37,10 @@ T = {
  'nl': dict(
   title='HBO5-verpleegkundige', loc='Nijlen, België',
   profile_h='Profiel',
-  profile='Gediplomeerd HBO5-verpleegkundige met ervaring in woonzorgcentra in België, bijna drie jaar als zelfstandige travel nurse in de Verenigde Staten en stages binnen diverse ziekenhuisafdelingen. Ik werk patiëntgericht, nauwkeurig en met aandacht voor kwaliteit en veiligheid. Sinds 2026 terug in België en op zoek naar nieuwe kansen als verpleegkundige.',
+  profile='Gediplomeerd HBO5-verpleegkundige met ervaring in woonzorgcentra in België, meer dan drie jaar als travel nurse in de Verenigde Staten en stages binnen diverse ziekenhuisafdelingen. Ik werk patiëntgericht, nauwkeurig en met aandacht voor kwaliteit en veiligheid. Sinds december 2026 terug in België en op zoek naar nieuwe kansen als verpleegkundige.',
   exp_h='Werkervaring',
   exp=[
+   ('Travel nurse, Verenigde Staten','Opdrachten als travel nurse','juli – dec. 2026',None,None),
    ('WZC Heilig Hart, Nijlen','Verpleegkundige · Woonzorgcentrum','mei – juli 2026','Verpleegkundige zorg, klinische observatie, medicatiezorg en rapportage.',None),
    ('Travel nurse, Verenigde Staten','JuliaSpace LLC · Zelfstandige','aug. 2023 – mei 2026','Tijdelijke opdrachten in Amerikaanse zorginstellingen: observatie en inschatting van patiënten, medicatietoediening, zorgplanning en rapportage, met snelle aanpassing aan nieuwe teams en protocollen.',
      ['aug. 2025 · Zes maanden zwangerschapsverlof (geboorte van June)','feb. 2024 · Zes maanden zwangerschapsverlof (geboorte van Julia)']),
