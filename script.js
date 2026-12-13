@@ -15,7 +15,7 @@ const I18N = {
     "nav.about": "About", "nav.experience": "Experience", "nav.education": "Education",
     "nav.skills": "Skills", "nav.contact": "Contact",
     "cta.cv": "CV", "cta.contact": "Contact me", "cta.experience": "See my experience ›",
-    "cta.email": "Send an email", "cta.cvLong": "Download CV (PDF)",
+    "cta.email": "Send an email", "cta.cvLong": "View CV (PDF)",
 
     "hero.badge": "Registered nurse · Open to opportunities in Belgium",
     "hero.title": "Registered nurse (HBO5).",
@@ -81,7 +81,7 @@ const I18N = {
     "nav.about": "Over mij", "nav.experience": "Ervaring", "nav.education": "Opleiding",
     "nav.skills": "Competenties", "nav.contact": "Contact",
     "cta.cv": "CV", "cta.contact": "Contacteer mij", "cta.experience": "Bekijk mijn ervaring ›",
-    "cta.email": "Stuur een e-mail", "cta.cvLong": "Download cv (pdf)",
+    "cta.email": "Stuur een e-mail", "cta.cvLong": "Bekijk cv (pdf)",
 
     "hero.badge": "Verpleegkundige · Op zoek naar kansen in België",
     "hero.title": "Gediplomeerd HBO5-verpleegkundige.",
