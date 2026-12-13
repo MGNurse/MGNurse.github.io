@@ -69,6 +69,7 @@ const I18N = {
     "skills.t1": "Clinical observation", "skills.t2": "Nursing procedures", "skills.t3": "Medication care",
     "skills.t4": "Patient support", "skills.t5": "Teamwork", "skills.t6": "Adaptability",
     "skills.t7": "Hygiene and infection prevention", "skills.t8": "Reporting",
+    "sk.tech": "Technical", "sk.people": "People", "sk.comp": "Computer", "sk.t1": "Vital signs and clinical observation", "sk.t2": "Medication preparation and administration (oral, SC, IM)", "sk.t3": "IV therapy and infusion care", "sk.t4": "Venipuncture and blood sampling", "sk.t5": "Wound care and pressure ulcer prevention", "sk.t6": "Urinary catheterisation", "sk.t7": "Blood glucose monitoring and insulin", "sk.t8": "Enteral tube feeding", "sk.t9": "Aseptic technique and infection prevention", "sk.t10": "Pain, fall and risk assessment", "sk.p1": "Patient and family support", "sk.p2": "Teamwork", "sk.p3": "Clear handover and reporting", "sk.p4": "Adaptability", "sk.c1": "Electronic patient records",
     "lang.nl": "Dutch", "lang.en": "English",
 
     "contact.eyebrow": "Contact", "contact.title": "Looking for a dedicated nurse?",
@@ -135,6 +136,7 @@ const I18N = {
     "skills.t1": "Klinische observatie", "skills.t2": "Verpleegtechnische handelingen", "skills.t3": "Medicatiezorg",
     "skills.t4": "Patiëntenbegeleiding", "skills.t5": "Teamwork", "skills.t6": "Flexibiliteit",
     "skills.t7": "Hygiëne en infectiepreventie", "skills.t8": "Rapportage",
+    "sk.tech": "Verpleegtechnisch", "sk.people": "Sociaal", "sk.comp": "Computer", "sk.t1": "Parameters en klinische observatie", "sk.t2": "Medicatie klaarzetten en toedienen (oraal, SC, IM)", "sk.t3": "Infuustherapie en -zorg", "sk.t4": "Bloedafname (venapunctie)", "sk.t5": "Wondzorg en decubituspreventie", "sk.t6": "Blaassondage", "sk.t7": "Glycemiecontrole en insuline", "sk.t8": "Sondevoeding", "sk.t9": "Aseptisch werken en infectiepreventie", "sk.t10": "Pijn-, val- en risico-inschatting", "sk.p1": "Begeleiding van patiënt en familie", "sk.p2": "Teamwork", "sk.p3": "Duidelijke overdracht en rapportage", "sk.p4": "Flexibiliteit", "sk.c1": "Elektronisch patiëntendossier",
     "lang.nl": "Nederlands", "lang.en": "Engels",
 
     "contact.eyebrow": "Contact", "contact.title": "Op zoek naar een toegewijde verpleegkundige?",

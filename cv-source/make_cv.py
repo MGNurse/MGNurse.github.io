@@ -28,7 +28,9 @@ T = {
   edu=[('HBO5 Nursing','Vesalius Institute, Deinze','2016 – 2020','Diploma obtained January 2020'),
        ('Social and Technical Sciences','Leiepoort, Sint-Theresia campus','2013 – 2016',None)],
   contact_h='Contact', skills_h='Skills', lang_h='Languages',
-  skills=['Patient support','Clinical observation','Nursing procedures','Medication care','Hygiene and infection prevention','Reporting','Teamwork','Adaptability','Word, Excel, PowerPoint'],
+  skills={'Technical':['Vital signs and clinical observation','Medication preparation and administration (oral, SC, IM)','IV therapy and infusion care','Venipuncture and blood sampling','Wound care and pressure ulcer prevention','Urinary catheterisation','Blood glucose monitoring and insulin','Enteral tube feeding','Aseptic technique and infection prevention','Pain, fall and risk assessment'],
+   'People':['Patient and family support','Teamwork','Clear handover and reporting','Adaptability'],
+   'Computer':['Electronic patient records','Word, Excel, PowerPoint']},
   langs=[('Dutch',''),('English',''),('Tagalog','')],
  ),
  'nl': dict(
@@ -58,7 +60,9 @@ T = {
   edu=[('HBO5 Verpleegkunde','Vesaliusinstituut, Deinze','2016 – 2020','Diploma behaald in januari 2020'),
        ('Sociale en technische wetenschappen','Leiepoort campus Sint-Theresia','2013 – 2016',None)],
   contact_h='Contact', skills_h='Competenties', lang_h='Talen',
-  skills=['Patiëntenbegeleiding','Klinische observatie','Verpleegtechnische handelingen','Medicatiezorg','Hygiëne en infectiepreventie','Rapportage','Teamwork','Flexibiliteit','Word, Excel, PowerPoint'],
+  skills={'Verpleegtechnisch':['Parameters en klinische observatie','Medicatie klaarzetten en toedienen (oraal, SC, IM)','Infuustherapie en -zorg','Bloedafname (venapunctie)','Wondzorg en decubituspreventie','Blaassondage','Glycemiecontrole en insuline','Sondevoeding','Aseptisch werken en infectiepreventie','Pijn-, val- en risico-inschatting'],
+   'Sociaal':['Begeleiding van patiënt en familie','Teamwork','Duidelijke overdracht en rapportage','Flexibiliteit'],
+   'Computer':['Elektronisch patiëntendossier','Word, Excel, PowerPoint']},
   langs=[('Nederlands',''),('Engels',''),('Tagalog','')],
  )}
 heart='<svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.6 3.3 5 6.8 5c2 0 3.6 1.1 5.2 3 1.6-1.9 3.2-3 5.2-3 3.5 0 5.6 3.6 4.3 6.8C19.5 16.4 12 21 12 21z"/></svg>'
@@ -66,7 +70,7 @@ for lang,d in T.items():
     exp=''.join(f'''<div class="job"><div class="jh"><b>{a}</b>{f'<span>{dt}</span>' if dt else ''}</div><div class="org">{o}</div>{f'<p>{desc}</p>' if desc else ''}{''.join(f'<div class="baby">{heart}{x}</div>' for x in (b or []))}</div>''' for a,o,dt,desc,b in d['exp'])
     plc=''.join(f'<div class="pl"><span>{a}</span><em>{b}</em></div>' for a,b in d['plc'])
     edu=''.join(f'''<div class="job"><div class="jh"><b>{a}</b><span>{dt}</span></div><div class="org">{o}</div>{f'<p>{x}</p>' if x else ''}</div>''' for a,o,dt,x in d['edu'])
-    skills=''.join(f'<span>{s}</span>' for s in d['skills'])
+    skills=''.join(f'<h4>{k}</h4><ul class="sk">'+''.join(f'<li>{x}</li>' for x in v)+'</ul>' for k,v in d['skills'].items())
     langs=''.join(f'<div class="lg"><b>{a}</b><span>{b}</span></div>' for a,b in d['langs'])
     html=f'''<!DOCTYPE html><html lang="{lang}"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -74,12 +78,12 @@ for lang,d in T.items():
 @page{{size:A4;margin:0}}*{{box-sizing:border-box}}
 body{{margin:0;font-family:"Plus Jakarta Sans",sans-serif;color:#0f2a2e;font-size:8.9pt;line-height:1.38;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .page{{width:210mm;height:297mm;display:grid;grid-template-columns:66mm 1fr;overflow:hidden}}
-aside{{background:#eef8f5;padding:14mm 8mm 10mm;border-right:1px solid #d6ece6}}
-.ph{{width:44mm;height:52mm;border-radius:6mm;object-fit:cover;display:block;margin:0 auto 8mm;border:3px solid #fff;box-shadow:0 6px 18px -8px rgba(14,60,60,.4)}}
-aside h3{{font-size:9pt;color:#0e8f7e;margin:6mm 0 2.5mm;letter-spacing:.02em}}
+aside{{background:#eef8f5;padding:11mm 7mm 8mm;border-right:1px solid #d6ece6}}
+.ph{{width:40mm;height:47mm;border-radius:6mm;object-fit:cover;display:block;margin:0 auto 4mm;border:3px solid #fff;box-shadow:0 6px 18px -8px rgba(14,60,60,.4)}}
+aside h3{{font-size:9pt;color:#0e8f7e;margin:4.5mm 0 1.5mm;letter-spacing:.02em}}
 .ci{{margin-bottom:1.6mm;font-size:8.8pt;word-break:break-word}}.ci small{{display:block;color:#5b6f73;font-size:7.6pt}}
 .tags span{{display:inline-block;background:#fff;border:1px solid #cfe7e1;border-radius:99px;padding:1mm 2.6mm;margin:0 1.2mm 1.4mm 0;font-size:8pt;font-weight:600;color:#0a6f62}}
-.lg{{display:flex;justify-content:space-between;margin-bottom:1.4mm;font-size:8.8pt}}.lg span{{color:#5b6f73}}
+aside h4{{font-size:8.2pt;margin:2.6mm 0 1.2mm;color:#0f2a2e}}.sk{{list-style:none;margin:0;padding:0}}.sk li{{position:relative;padding-left:3.2mm;margin-bottom:.9mm;font-size:8.1pt;line-height:1.3;color:#33494d}}.sk li::before{{content:"";position:absolute;left:0;top:1.5mm;width:1.4mm;height:1.4mm;border-radius:50%;background:#0e8f7e}}.lg{{display:flex;justify-content:space-between;margin-bottom:1.4mm;font-size:8.8pt}}.lg span{{color:#5b6f73}}
 main{{padding:11mm 12mm 6mm 11mm}}
 h1{{font-size:27pt;line-height:1.02;letter-spacing:-.03em;margin:0;font-weight:800}}h1 i{{font-style:normal;color:#0e8f7e}}
 .sub{{font-size:11.5pt;font-weight:700;color:#0a6f62;margin:2.5mm 0 5mm}}
@@ -97,7 +101,7 @@ h2{{font-size:10.5pt;margin:3.8mm 0 2mm;display:flex;align-items:center;gap:3mm}
 <aside><img class="ph" src="data:image/jpeg;base64,{photo}">
 <h3>{d['contact_h']}</h3>
 <div class="ci">m.acebutse@gmail.com</div><div class="ci">+32 487 76 36 15</div><div class="ci">{d['loc']}</div>
-<h3>{d['skills_h']}</h3><div class="tags">{skills}</div>
+<h3>{d['skills_h']}</h3>{skills}
 <h3>{d['lang_h']}</h3>{langs}
 </aside>
 <main><h1>Mary Grace<br><i>Acebutse</i></h1><div class="sub">{d['title']}</div>
